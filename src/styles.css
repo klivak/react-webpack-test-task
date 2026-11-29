@@ -54,12 +54,11 @@ button {
 }
 
 .card {
-  background: #1e3a5f;
+  background: radial-gradient(circle 354px at calc(7% + 250px) 50%, #ffd43b1f 11%, transparent 78%) #1e3a5f;
   border: 2px solid currentColor;
   border-radius: 6px;
   padding: 1rem;
   width: 210px;
-  overflow: hidden;
   margin-bottom: 1rem;
   position: relative;
   z-index: 1;
@@ -73,18 +72,6 @@ button {
     height: 3px;
     background: #ffd43b;
     z-index: 1;
-  }
-
-  &::after {
-    content: '';
-    position: absolute;
-    top: calc(50% - 250px);
-    left: 7%;
-    width: 500px;
-    height: 500px;
-    border-radius: 50%;
-    background-image: radial-gradient(#ffd43b1f 11%, transparent 78%);
-    z-index: -1;
   }
 }
 
@@ -108,6 +95,7 @@ button:focus-visible {
   background: #1e3a5f;
   border: 2px solid currentColor;
   border-radius: 6px;
+  z-index: 2;
 }
 
 .dropdown-menu.up {
