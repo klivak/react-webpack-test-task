@@ -107,6 +107,7 @@ button:focus-visible {
 .dropdown-menu li {
   padding: 0.25rem 1.25rem;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .dropdown-menu li:hover {
