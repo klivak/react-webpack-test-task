@@ -124,3 +124,11 @@ button:focus-visible {
 .dropdown-menu li:hover {
   background: rgba(255, 212, 59, 0.2);
 }
+
+.card-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
